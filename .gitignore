@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Other
+*.DS_Store
+ML-2 Report.pdf
+project_report.txt
+visuals/
+*.png
